@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-commerce &amp; Seller Performance Analytics with SQL</title>
+<meta name="claude:search" content="Case study page from a data analytics portfolio. Visitors read a project fact sheet with context, role, methods, key result and limits, then the full case study with figures, tables and downloadable resources. Clean editorial layout with ultramarine accents, an illustrated header and a table of contents.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/project.css">
+</head>
+<body>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html">Aya <b>El Fersi</b></a>
+  <nav class="nav" aria-label="Sections"><a href="../index.html#skills">Skills</a><a href="../index.html#projects">Projects</a><a href="../index.html#contact">Contact</a></nav>
+</div></header>
+
+<section class="band phead"><div class="wrap">
+  <a class="back" href="../index.html#projects">← All projects</a>
+  <div class="hd"><div>
+    <div class="chips"><span class="chip">SQL</span><span class="chip">SQLite / DB Browser for SQLite</span><span class="chip">Business Analysis</span><span class="chip">Data Analysis</span></div>
+    <h1>E-commerce &amp; Seller Performance Analytics with SQL</h1>
+    
+  </div><div class="cover" id="cover" data-c="sql" aria-hidden="true"></div></div>
+  <dl class="sheet"><dt>Context:</dt><dd>Personal project, August – September 2026 (after M1 BDEEM) · <em>Self-initiated</em></dd><dt>Question:</dt><dd>Which sellers drive sales, and how do sales and seller performance evolve over time?</dd><dt>Scope:</dt><dd>Brazilian E-Commerce Public Dataset by Olist (Kaggle): relational database with orders, customers, sellers, products, payments and reviews. Amounts in Brazilian reais (BRL); sales = sum of product prices, excluding freight.</dd><dt>My role:</dt><dd>Individual project</dd><dt>Data &amp; methods:</dt><dd>SQLite / DB Browser for SQLite: JOINs, aggregations (GROUP BY, HAVING), CTEs, window functions (RANK), monthly time series</dd><dt>Deliverables:</dt><dd>SQL queries file on GitHub (button below)</dd><dt>Key result:</dt><dd class="hi">13.59M BRL in sales across 3,095 sellers; average basket of 137.75 BRL; 2,997 customers with 2 or more orders</dd><dt>Limits &amp; what I learned:</dt><dd>Descriptive analysis on public data. Freight, costs and margins are not included, and the recommendations have not been tested. I learned to translate business questions into SQL queries across several related tables.</dd></dl>
+</div></section>
+
+<section class="band body"><div class="wrap">
+  <nav class="toc" aria-label="On this page"><a href="#project-objective">Project Objective</a><a href="#methodology">Methodology</a><a href="#key-findings">Key Findings</a><a href="#key-metrics"> Key Metrics</a><a href="#business-recommendations-based-on-public">Business Recommendations (based on public data, not implemented)</a><a href="#sql-analysis">SQL Analysis</a></nav>
+  <div class="main"><section class="sec" id="project-objective"><h2>Project Objective</h2><p>Analyze e-commerce sales and seller performance using SQL to identify top-performing sellers, track sales trends, and extract actionable business insights to support commercial decision-making.</p>
+<p><strong>Dataset:</strong> Brazilian E-Commerce Public Dataset by Olist</p>
+<p><strong>Database:</strong> Relational e-commerce database with orders, customers, sellers, products, payments and reviews.</p>
+<p><strong>Source: </strong><a href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Kaggle</a></p></section><section class="sec" id="methodology"><h2>Methodology</h2><ul><li>Explored a relational e-commerce database using SQL.</li><li>Used <strong>JOINs</strong> to combine orders, sellers, products, and customer data.</li><li>Applied <strong>aggregations </strong>and<strong> GROUP BY</strong> to calculate sales and seller performance KPIs.</li><li>Used CTEs and a window function (RANK) to identify the best seller in each product category.</li><li>Analyzed sales trends over time using monthly data.</li></ul></section><section class="sec" id="key-findings"><h2>Key Findings</h2><ul><li><strong>Sales concentration:</strong> A limited number of sellers generate a significant share of total sales.</li><li><strong>Seller performance:</strong> Some high-volume sellers have an average basket below the overall average, highlighting potential opportunities to increase order value.</li><li><strong>Category leadership:</strong> Seller performance varies across product categories, with some sellers leading specific categories.</li><li><strong>Customer retention:</strong> Repeat customers exist, but most customers with multiple orders have only two purchases.</li><li><strong>Sales trends:</strong> Sales increased significantly from 2017 onwards, with several high-performing months in 2018.</li><li><strong>Seller dynamics:</strong> Monthly analysis reveals significant variations in seller performance over time.</li></ul></section><section class="sec" id="key-metrics"><h2><strong> Key Metrics</strong></h2><ul><li><strong>13.59M BRL</strong> — Total sales amount analyzed</li><li><strong>3,095</strong> — Sellers analyzed</li><li><strong>4,391 BRL</strong> — Average sales per seller</li><li><strong>137.75 BRL</strong> — Overall average basket</li><li><strong>2,997</strong> — Customers with 2+ orders</li></ul></section><section class="sec" id="business-recommendations-based-on-public"><h2>Business Recommendations (based on public data, not implemented)</h2><ul><li><strong>Monitor strategic sellers:</strong> Track the performance of top sellers and identify significant changes in their sales activity.</li><li><strong>Support growing sellers:</strong> Identify sellers with positive sales dynamics and provide targeted commercial support.</li><li><strong>Develop low-performing sellers:</strong> Use seller performance KPIs to identify opportunities to improve activity and average order value.</li><li><strong>Plan for high-demand periods:</strong> Use monthly sales trends to anticipate periods of higher activity and support commercial and operational planning.</li></ul></section><section class="sec" id="sql-analysis"><h2>SQL Analysis</h2><p>The analysis covered:</p>
+<ul><li>Seller sales performance</li><li>Seller performance KPIs</li><li>Top-performing sellers</li><li>Best seller by product category</li><li>Customer repeat purchase behavior</li><li>Monthly sales trends</li><li>Monthly seller performance</li></ul>
+<a class="btn" href="https://github.com/elfersi/E-commerce-Seller-Performance-Analytics-with-SQL/blob/main/queries_finales.sql">View SQL Queries →</a></section></div>
+</div></section>
+
+<footer class="band pnext"><div class="wrap">
+  <a href="market-basket.html"><span>← Previous</span>Market Basket Analysis</a>
+  <a href="hostease.html" class="r"><span>Next →</span>AI - Driven Dynamic Pricing Strategy — HostEase</a>
+</div></footer>
+<footer class="band foot"><div class="wrap"><span>Data Analytics Portfolio | Aya El Fersi</span><a href="../index.html#contact">Contact</a></div></footer>
+<script src="../assets/covers.js"></script>
+<script>{const c=document.getElementById('cover');if(c&&window.COVERS)c.innerHTML=window.COVERS[c.dataset.c];
+const pg=document.getElementById('prog');const f=()=>{const d=document.documentElement;pg.style.transform=`scaleX(${d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight)})`;};addEventListener('scroll',f,{passive:true});f();
+const links=[...document.querySelectorAll('.toc a')];const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));}});},{rootMargin:'-30% 0px -60% 0px'});secs.forEach(s=>s&&io.observe(s));}</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</body>
+</html>

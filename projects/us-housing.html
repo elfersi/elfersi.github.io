@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>US Housing Market Analysis</title>
+<meta name="claude:search" content="Case study page from a data analytics portfolio. Visitors read a project fact sheet with context, role, methods, key result and limits, then the full case study with figures, tables and downloadable resources. Clean editorial layout with ultramarine accents, an illustrated header and a table of contents.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/project.css">
+</head>
+<body>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html">Aya <b>El Fersi</b></a>
+  <nav class="nav" aria-label="Sections"><a href="../index.html#skills">Skills</a><a href="../index.html#projects">Projects</a><a href="../index.html#contact">Contact</a></nav>
+</div></header>
+
+<section class="band phead"><div class="wrap">
+  <a class="back" href="../index.html#projects">← All projects</a>
+  <div class="hd"><div>
+    <div class="chips"><span class="chip">R</span><span class="chip">ggplot2</span><span class="chip">Regression</span></div>
+    <h1>US Housing Market Analysis</h1>
+    
+  </div><div class="cover" id="cover" data-c="housing" aria-hidden="true"></div></div>
+  <dl class="sheet"><dt>Context:</dt><dd>Data Analysis and Software course, M1 BDEEM, December 2025 – January 2026 · <em>Academic project</em></dd><dt>Question:</dt><dd>Can property characteristics and neighborhood attributes explain housing price variation?</dd><dt>Scope:</dt><dd>Kaggle USA Housing Dataset (ArnavGupta): 300 observations, 9 explanatory variables, 1 target variable (Price, in USD)</dd><dt>My role:</dt><dd>Individual project</dd><dt>Data &amp; methods:</dt><dd>R (Tidyverse, ggplot2): data inspection, missing values check, exploratory data analysis, visualization, simple and multiple linear regression</dd><dt>Data quality:</dt><dd>Missing values checked for key variables (see R script)</dd><dt>Deliverables:</dt><dd>Project report (PDF), R script, GitHub repository (links below)</dd><dt>Key result:</dt><dd class="hi">No statistically significant relationship found (multiple regression: R² = 0.0043, p = 0.937)</dd><dt>Limits &amp; what I learned:</dt><dd>Omitted variables (income, mortgage access, precise location), measurement issues and multicollinearity. Meaningful analysis requires richer data and more advanced methods.</dd></dl>
+</div></section>
+
+<section class="band body"><div class="wrap">
+  <nav class="toc" aria-label="On this page"><a href="#project-overview">Project Overview</a><a href="#business-question">Business Question</a><a href="#data">Data</a><a href="#methodology">Methodology</a><a href="#results">Results</a><a href="#discussion-amp-limitations">Discussion &amp; Limitations</a><a href="#conclusion">Conclusion</a><a href="#resources">Resources</a><a href="#skills-demonstrated"> Skills Demonstrated</a></nav>
+  <div class="main"><figure class="fig"><a href="../assets/img/housing-0.png" class="zoom"><img src="../assets/img/housing-0.png" alt="Project figure" loading="lazy"></a></figure><section class="sec" id="project-overview"><h2>Project Overview</h2><p>This project analyzes US housing prices using Kaggle data. It examines how structural features and neighborhood attributes affect property values. The analysis uses descriptive statistics, scatterplots, and linear regression models to reveal patterns in the housing market.</p>
+<p>This project was conducted as part of my Master's degree, with a focus on data analysis and applied economics.</p></section><section class="sec" id="business-question"><h2>Business Question</h2><p>Can property characteristics and neighborhood attributes explain housing price variation?</p></section><section class="sec" id="data"><h2>Data</h2><p><strong>Dataset source:</strong> Kaggle - USA Housing Dataset (ArnavGupta)</p>
+<p><strong>Link:</strong> <a href="https://www.kaggle.com/datasets/arnavgupta1205/usa-housing-dataset">https://www.kaggle.com/datasets/arnavgupta1205/usa-housing-dataset</a></p>
+<p>Dataset size: 300 observations</p>
+<p>9 explanatory variables</p>
+<p>1 target variable (Price)</p>
+<p><strong>Key variables:</strong></p>
+<ul><li><strong>Price:</strong> Housing price (dependent variable)</li><li><strong>SquareFeet:</strong> Property size</li><li><strong>Bedrooms &amp; Bathrooms:</strong> Number of rooms</li><li><strong>YearBuilt:</strong> Construction year</li><li><strong>GarageSpaces &amp; LotSize:</strong> Structural features</li><li><strong>CrimeRate:</strong> Neighborhood safety measure</li><li><strong>SchoolRating:</strong> School quality indicator</li><li><strong>ZipCode:</strong> Geographic location</li></ul></section><section class="sec" id="methodology"><h2>Methodology</h2><p>Workflow</p>
+<ul class="steps"><li>Data inspection</li><li>Data cleaning</li><li>Exploratory Data Analysis (EDA)</li><li>Data visualization</li><li>Simple Linear Regression</li><li>Multiple Linear Regression</li><li>Results interpretation</li></ul></section><section class="sec" id="results"><h2>Results</h2><p>The analysis highlights substantial heterogeneity in the housing market and confirms that no single variable can explain price variation on its own.</p>
+<p>Key descriptive statistics:</p>
+<ul><li>Housing prices range from $112,666 to $999,684 (median: $505,807; mean: $522,762)</li><li>Property size ranges from 840 to 4,997 sq. ft. (median: 3,127 sq. ft.)</li><li>Crime rate ranges from 0.19 to 99.71; school rating ranges from 1 to 9 (median: 5)</li></ul>
+<p>Key Visualizations:</p>
+<ul><li>Figure 1 shows the relationship between housing prices and size<figure class="fig"><a href="../assets/img/housing-1.png" class="zoom"><img src="../assets/img/housing-1.png" alt="The relationship is positive in theory, but the data shows high dispersion and no clear linear pattern." loading="lazy"></a><figcaption>The relationship is positive in theory, but the data shows high dispersion and no clear linear pattern.</figcaption></figure></li><li>Figure 2 shows the relationship between housing prices and neighborhood crime rate<figure class="fig"><a href="../assets/img/housing-2.png" class="zoom"><img src="../assets/img/housing-2.png" alt="No clear negative relationship appears in the sample." loading="lazy"></a><figcaption>No clear negative relationship appears in the sample.</figcaption></figure></li><li>Figure 3 shows the relationship between housing prices and school rating<figure class="fig"><a href="../assets/img/housing-3.png" class="zoom"><img src="../assets/img/housing-3.png" alt="Housing prices remain highly dispersed across school ratings." loading="lazy"></a><figcaption>Housing prices remain highly dispersed across school ratings.</figcaption></figure></li></ul>
+<p>Regression analysis:</p>
+<ul><li>Simple regressions reveal no statistically significant effect of size, crime rate, or school quality on price</li><li>Multiple regression (including square footage, bedrooms, bathrooms, crime rate, and school rating) confirms this lack of significance (R² = 0.0043, p = 0.937), though coefficients align with expected patterns</li><li>Insight: Housing prices depend on multiple interacting factors, simple bivariate relationships cannot fully explain price variation</li></ul></section><section class="sec" id="discussion-amp-limitations"><h2>Discussion &amp; Limitations</h2><p>The analysis found no statistically significant relationships between housing prices and the selected variables. This reflects dataset limitations rather than contradictions with economic theory.</p>
+<p><strong>Key limitations:</strong></p>
+<ul><li><strong>Omitted variables:</strong> The dataset excludes important factors like household income, employment rates, mortgage access, property condition, and proximity to economic centers. Household income directly determines purchasing power and willingness to pay, precise location influences access to city centers and amenities, and mortgage availability shapes demand through borrowing capacity. Including these variables would better explain housing price variation beyond basic property characteristics</li><li><strong>Measurement issues:</strong> SchoolRating and CrimeRate may not accurately reflect real conditions. ZipCode is too broad to capture spatial effects.</li><li><strong>Multicollinearity:</strong> SquareFeet, Bedrooms, and Bathrooms overlap, reducing the precision of coefficient estimates.</li></ul>
+<p><strong>Future improvements:</strong></p>
+<ul><li>Add richer variables: income, employment, renovations, and precise geographic coordinates.</li><li>Apply spatial econometric models or nonlinear machine learning to capture complex interactions and location effects.</li></ul></section><section class="sec" id="conclusion"><h2>Conclusion</h2><p>This project examined the factors that drive housing prices in the US through descriptive statistics, visualizations, and linear regression models.</p>
+<p>Key takeaways:</p>
+<ul><li>Housing size, number of rooms, crime rate, and school quality alone do not explain price variations in this dataset.</li><li>Housing prices depend on complex, multidimensional factors that interact in ways simple models cannot capture.</li><li>Meaningful analysis requires richer data and more advanced methods.</li></ul>
+<p>This project demonstrates an end-to-end data analysis workflow, from data exploration to statistical modeling and interpretation.</p></section><section class="sec" id="resources"><h2>Resources</h2><p>Dataset:</p>
+<p>Kaggle - USA Housing Dataset (ArnavGupta)</p>
+<p><a href="https://www.kaggle.com/datasets/arnavgupta1205/usa-housing-dataset">https://www.kaggle.com/datasets/arnavgupta1205/usa-housing-dataset</a></p>
+<p>Project Report (PDF):</p>
+<a class="res" href="../assets/files/housing/Report.pdf"><span class="ic">PDF</span><b>Report.pdf</b><span class="muted">491 KiB</span></a>
+<p>R Script</p>
+<a class="res" href="https://github.com/elfersi/us-housing-data-analysis/blob/main/housing_analysis.R"><span class="ic">Link</span><b>https://github.com/elfersi/us-housing-data-analysis/blob/main/housing_analysis.R</b></a>
+<p>GitHub Repository</p>
+<a class="res" href="https://github.com/elfersi/us-housing-data-analysis"><span class="ic">Link</span><b>https://github.com/elfersi/us-housing-data-analysis</b></a></section><section class="sec" id="skills-demonstrated"><h2><strong> Skills Demonstrated</strong></h2><div class="cards"><div class="card"><p><strong>Data Analysis</strong></p>
+<ul><li>Data Cleaning</li><li>Exploratory Data Analysis</li><li>Statistical Interpretation</li><li>Linear Regression</li></ul></div><div class="card"><p><strong>Visualization</strong></p>
+<ul><li>Data Visualization</li><li>ggplot2</li></ul></div><div class="card"><p><strong>Technical</strong></p>
+<ul><li>R</li><li>Tidyverse</li></ul></div><div class="card"><p><strong>Analytical</strong></p>
+<ul><li>Critical Thinking</li><li>Results Interpretation</li></ul></div></div></section></div>
+</div></section>
+
+<footer class="band pnext"><div class="wrap">
+  <a href="financial-network.html"><span>← Previous</span>Financial Network Investigation</a>
+  <a href="power-bi-supply-chain.html" class="r"><span>Next →</span>Power BI — E-Commerce Sales &amp; Supply Chain Performance</a>
+</div></footer>
+<footer class="band foot"><div class="wrap"><span>Data Analytics Portfolio | Aya El Fersi</span><a href="../index.html#contact">Contact</a></div></footer>
+<script src="../assets/covers.js"></script>
+<script>{const c=document.getElementById('cover');if(c&&window.COVERS)c.innerHTML=window.COVERS[c.dataset.c];
+const pg=document.getElementById('prog');const f=()=>{const d=document.documentElement;pg.style.transform=`scaleX(${d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight)})`;};addEventListener('scroll',f,{passive:true});f();
+const links=[...document.querySelectorAll('.toc a')];const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));}});},{rootMargin:'-30% 0px -60% 0px'});secs.forEach(s=>s&&io.observe(s));}</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</body>
+</html>

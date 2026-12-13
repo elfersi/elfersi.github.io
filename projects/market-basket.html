@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market Basket Analysis</title>
+<meta name="claude:search" content="Case study page from a data analytics portfolio. Visitors read a project fact sheet with context, role, methods, key result and limits, then the full case study with figures, tables and downloadable resources. Clean editorial layout with ultramarine accents, an illustrated header and a table of contents.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/project.css">
+</head>
+<body>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html">Aya <b>El Fersi</b></a>
+  <nav class="nav" aria-label="Sections"><a href="../index.html#skills">Skills</a><a href="../index.html#projects">Projects</a><a href="../index.html#contact">Contact</a></nav>
+</div></header>
+
+<section class="band phead"><div class="wrap">
+  <a class="back" href="../index.html#projects">← All projects</a>
+  <div class="hd"><div>
+    <div class="chips"><span class="chip">Python</span><span class="chip">Association Rules</span><span class="chip">Apriori</span><span class="chip">Data Analytics</span><span class="chip">Orange Data Mining</span></div>
+    <h1>Market Basket Analysis</h1>
+    
+  </div><div class="cover" id="cover" data-c="basket" aria-hidden="true"></div></div>
+  <dl class="sheet"><dt>Context:</dt><dd>Master 1 thesis (M1 BDEEM), May – July 2026 · <em>Individual research project</em></dd><dt>Question:</dt><dd>Which products are bought together, and do these associations remain stable over time?</dd><dt>Scope:</dt><dd>Kaggle grocery transactions dataset: 38,765 purchase lines grouped into 14,963 shopping baskets (one basket = one customer on one date)</dd><dt>My role:</dt><dd>Individual project</dd><dt>Data &amp; methods:</dt><dd>Orange Data Mining (exploration, frequent itemsets) and Python (pandas, mlxtend): Apriori algorithm, support / confidence / lift, monthly analysis. Thresholds: min support 0.001, min confidence 0.001</dd><dt>Deliverables:</dt><dd>Final research report (PDF), Python notebook, presentation, GitHub repository (links below)</dd><dt>Key result:</dt><dd class="hi">One of the strongest rules, {whole milk, yogurt} → {sausage}: support 0.147%, confidence 13.17%, lift 2.18. It appeared in only 5 months out of 12, so the association is not stable over time.</dd><dt>Limits &amp; what I learned:</dt><dd>Retailer and context of the data are not documented; no prices, promotions or customer data; low support for the strongest rules; the monthly analysis covers a single rule. I learned that a sparse dataset can block a tool (Orange generated no rules) and that the choice of thresholds is decisive.</dd></dl>
+</div></section>
+
+<section class="band body"><div class="wrap">
+  <nav class="toc" aria-label="On this page"><a href="#objective">Objective</a><a href="#methodology">Methodology</a><a href="#data-preparation"># Data Preparation</a><a href="#tools-amp-analysis"># Tools &amp; Analysis</a><a href="#association-rule-mining"># Association Rule Mining</a><a href="#key-findings">Key Findings</a><a href="#product-associations"># Product Associations</a><a href="#temporal-analysis"># Temporal Analysis</a><a href="#business-applications"># Business Applications</a><a href="#skills-developed">Skills Developed</a><a href="#project-files">Project Files</a><a href="#links">Links</a></nav>
+  <div class="main"><section class="sec intro"><p>Analysis of consumer purchasing behaviour using transactional retail data and association rule mining. The project combines Orange Data Mining for exploratory analysis with Python for advanced association-rule extraction using the Apriori algorithm. A temporal analysis was also conducted to examine how product associations evolved across different months.</p></section><section class="sec" id="objective"><h2>Objective</h2><p>To identify product associations in retail transactions and investigate whether these associations remain stable over time, while comparing the analytical capabilities of Orange Data Mining and Python.</p></section><section class="sec" id="methodology"><h2>Methodology</h2></section><section class="sec" id="data-preparation"><h2># Data Preparation</h2><p>The transactional dataset was cleaned and transformed into a basket format, with each transaction representing a set of purchased products. Product presence was encoded in a binary format to prepare the data for frequent itemset and association rule mining.</p></section><section class="sec" id="tools-amp-analysis"><h2># Tools &amp; Analysis</h2><p>Orange Data Mining was used for exploratory analysis and frequent itemset discovery. Python, using pandas and mlxtend, was then used for more advanced association rule mining with the Apriori algorithm, based on support, confidence and lift.</p></section><section class="sec" id="association-rule-mining"><h2># Association Rule Mining</h2><p>Association rules were evaluated using support, confidence and lift to identify meaningful product relationships. The Apriori algorithm was selected for its transparency and interpretability, while a monthly analysis was conducted to examine how selected associations evolved over time.</p></section><section class="sec" id="key-findings"><h2>Key Findings</h2></section><section class="sec" id="product-associations"><h2># Product Associations</h2><p>The most frequently purchased products were whole milk (in 15.79% of baskets), other vegetables (12.21%), rolls/buns (11.00%), soda (9.71%) and yogurt (8.59%).</p>
+<p>Several of the strongest associations involved whole milk, yogurt and sausage: {whole milk, yogurt} → {sausage} (lift 2.18), {sausage, whole milk} → {yogurt} (lift 1.91) and {sausage, yogurt} → {whole milk} (lift 1.62). Another notable rule was {specialty chocolate} → {citrus fruit} (lift 1.65).</p>
+<p>These rules have low support (e.g. 0.147% of baskets for {whole milk, yogurt} → {sausage}), so they concern a limited number of transactions and should be interpreted with caution.</p></section><section class="sec" id="temporal-analysis"><h2># Temporal Analysis</h2><p>The rule {whole milk, yogurt} → {sausage} was analysed month by month. It appeared in only 5 months (January, March, April, September and November), with the highest support in January (0.465%) and November (0.393%) and much weaker values in March, April and September. The association is therefore not stable over the year.</p></section><section class="sec" id="business-applications"><h2># Business Applications</h2><p>The findings can support product placement, cross-selling, product bundling, targeted promotions, inventory planning and recommendation strategies. Temporal analysis can also help businesses adapt their marketing and product strategies to changing purchasing patterns.</p></section><section class="sec" id="skills-developed"><h2>Skills Developed</h2><ul><li>Python &amp; pandas</li><li>Association Rule Mining</li><li>Apriori Algorithm</li><li>Data Cleaning &amp; Transformation</li><li>Exploratory Data Analysis</li><li>Statistical Interpretation</li><li>Business &amp; Consumer Insights</li></ul></section><section class="sec" id="project-files"><h2>Project Files</h2><p><strong>Final Report</strong></p>
+<p>Market Basket Analysis — Final Research Report</p>
+<a class="res" href="../assets/files/basket/Market_Basket_Analysis-Final_Research_Report.pdf"><span class="ic">PDF</span><b>Market Basket Analysis — Final Research Report.pdf</b><span class="muted">1.3 MiB</span></a>
+<p><strong>Python Analysis</strong></p>
+<p>Data preparation, Apriori algorithm, association rules and temporal analysis</p>
+<a class="res" href="../assets/files/basket/Market_Basket_Analysis.ipynb"><span class="ic">Notebook</span><b>Market_Basket_Analysis.ipynb</b><span class="muted">120.2 KiB</span></a>
+<p><strong>Project Presentation</strong></p>
+<p>Presentation of the methodology, results and managerial implications</p>
+<a class="res" href="../assets/files/basket/Market_Basket_Analysis_Presentation.pdf"><span class="ic">PDF</span><b>Market_Basket_Analysis_Presentation.pdf</b><span class="muted">697.1 KiB</span></a></section><section class="sec" id="links"><h2>Links</h2><p><a href="https://github.com/elfersi/market-basket-analysis"><strong> GitHub Repository</strong></a></p></section></div>
+</div></section>
+
+<footer class="band pnext"><div class="wrap">
+  <a href="power-bi-supply-chain.html"><span>← Previous</span>Power BI — E-Commerce Sales &amp; Supply Chain Performance</a>
+  <a href="sql-seller-performance.html" class="r"><span>Next →</span>E-commerce &amp; Seller Performance Analytics with SQL</a>
+</div></footer>
+<footer class="band foot"><div class="wrap"><span>Data Analytics Portfolio | Aya El Fersi</span><a href="../index.html#contact">Contact</a></div></footer>
+<script src="../assets/covers.js"></script>
+<script>{const c=document.getElementById('cover');if(c&&window.COVERS)c.innerHTML=window.COVERS[c.dataset.c];
+const pg=document.getElementById('prog');const f=()=>{const d=document.documentElement;pg.style.transform=`scaleX(${d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight)})`;};addEventListener('scroll',f,{passive:true});f();
+const links=[...document.querySelectorAll('.toc a')];const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));}});},{rootMargin:'-30% 0px -60% 0px'});secs.forEach(s=>s&&io.observe(s));}</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</body>
+</html>
