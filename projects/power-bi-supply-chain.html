@@ -9,12 +9,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/project.css">
+<link rel="alternate" hreflang="fr" href="../fr/projects/power-bi-supply-chain.html">
 </head>
 <body>
 <div class="prog" id="prog" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
   <a class="brand" href="../index.html">Aya <b>El Fersi</b></a>
-  <nav class="nav" aria-label="Sections"><a href="../index.html#skills">Skills</a><a href="../index.html#projects">Projects</a><a href="../index.html#contact">Contact</a></nav>
+  <nav class="nav" aria-label="Sections"><a href="../index.html#skills">Skills</a><a href="../index.html#projects">Projects</a><a href="../index.html#contact">Contact</a><span class="lang"><b aria-current="true">EN</b><a href="../fr/projects/power-bi-supply-chain.html" hreflang="fr" lang="fr" aria-label="Version française">FR</a></span></nav>
 </div></header>
 
 <section class="band phead"><div class="wrap">
@@ -28,7 +29,7 @@
 </div></section>
 
 <section class="band body"><div class="wrap">
-  <nav class="toc" aria-label="On this page"><a href="#project-overview">Project Overview</a><a href="#my-contribution-supply-chain-performance">My Contribution — Supply Chain Performance Analysis</a><a href="#key-findings">Key Findings</a><a href="#recommended-2019-supply-chain-objectives">Recommended 2019 Supply Chain Objectives</a><a href="#power-bi-dashboard">Power BI Dashboard</a><a href="#skills-developed">Skills Developed</a><a href="#project-report">Project Report</a><a href="#team-amp-my-role">Team &amp; My Role</a></nav>
+  <nav class="toc" aria-label="On this page"><a href="#project-overview">Project Overview</a><a href="#my-contribution-supply-chain-performance">My Contribution — Supply Chain Performance Analysis</a><a href="#key-findings">Key Findings</a><a href="#recommended-2019-supply-chain-objectives">Recommended 2019 Supply Chain Objectives</a><a href="#power-bi-dashboard">Power BI Dashboard</a><a href="#skills-developed">Skills Developed</a><a href="#project-report">Project Report</a><a href="#team-my-role">Team &amp; My Role</a></nav>
   <div class="main"><section class="sec" id="project-overview"><h2>Project Overview</h2><p>This group project focused on analyzing the sales and supply chain performance of a global e-commerce company from 2015 to 2018 using Power BI.</p>
 <p>The project combined external market analysis with an internal analysis of sales, customer, product, regional, and supply chain performance. Power BI was used to prepare and model the data, develop KPIs, and create interactive visualizations to support data-driven managerial decision-making.</p>
 <p>The project was completed as a team of five members, with my main contribution focusing on the Supply Chain Performance Analysis.</p></section><section class="sec" id="my-contribution-supply-chain-performance"><h2>My Contribution — Supply Chain Performance Analysis</h2><p>My main contribution to this group project was the analysis of Supply Chain Performance from 2015 to 2018.</p>
@@ -46,7 +47,7 @@
 <figure class="fig"><a href="../assets/img/powerbi-1.png" class="zoom"><img src="../assets/img/powerbi-1.png" alt="Delivery Performance by Shipping Mode" loading="lazy"></a><figcaption><strong>Delivery Performance by Shipping Mode</strong></figcaption></figure>
 <figure class="fig"><a href="../assets/img/powerbi-2.png" class="zoom"><img src="../assets/img/powerbi-2.png" alt="Actual vs Scheduled Shipping Time" loading="lazy"></a><figcaption><strong>Actual vs Scheduled Shipping Time</strong></figcaption></figure>
 <figure class="fig"><a href="../assets/img/powerbi-3.png" class="zoom"><img src="../assets/img/powerbi-3.png" alt="Project figure" loading="lazy"></a></figure></section><section class="sec" id="skills-developed"><h2>Skills Developed</h2><ul><li>Power BI &amp; Data Visualization</li><li>DAX &amp; KPI Development</li><li>Power Query &amp; Data Transformation</li><li>Data Cleaning &amp; Data Modeling</li><li>Supply Chain Performance Analysis</li><li>Business Performance Analysis</li><li>Data-Driven Problem Identification</li><li>KPI-Based Decision Making</li></ul></section><section class="sec" id="project-report"><h2>Project Report</h2><p>The final report presents the complete group analysis, including the external e-commerce market analysis, internal sales and customer performance, supply chain analysis, and the methodological choices made in Power BI.</p>
-<a class="res" href="../assets/files/powerbi/Power_BI_Ecommerce_Supply_Chain_Performance_Report.pdf"><span class="ic">PDF</span><b>Power_BI_Ecommerce_Supply_Chain_Performance_Report.pdf</b><span class="muted">559.8 KiB</span></a></section><section class="sec" id="team-amp-my-role"><h2>Team &amp; My Role</h2><p><strong>Group Project - 5 Members</strong></p>
+<a class="res" href="../assets/files/powerbi/Power_BI_Ecommerce_Supply_Chain_Performance_Report.pdf"><span class="ic">PDF</span><b>Power_BI_Ecommerce_Supply_Chain_Performance_Report.pdf</b><span class="muted">559.8 KiB</span></a></section><section class="sec" id="team-my-role"><h2>Team &amp; My Role</h2><p><strong>Group Project - 5 Members</strong></p>
 <p>Nermine ACHOURI</p>
 <p>Manal AZOUZOU</p>
 <p>Maleah DOYLE</p>
@@ -64,7 +65,7 @@
 <script src="../assets/covers.js"></script>
 <script>{const c=document.getElementById('cover');if(c&&window.COVERS)c.innerHTML=window.COVERS[c.dataset.c];
 const pg=document.getElementById('prog');const f=()=>{const d=document.documentElement;pg.style.transform=`scaleX(${d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight)})`;};addEventListener('scroll',f,{passive:true});f();
-const links=[...document.querySelectorAll('.toc a')];const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const links=[...document.querySelectorAll('.toc a')];const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1)));
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));}});},{rootMargin:'-30% 0px -60% 0px'});secs.forEach(s=>s&&io.observe(s));}</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </body>

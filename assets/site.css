@@ -29,3 +29,12 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--blue);outline-offset:
 .foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .foot a{color:var(--soft)}
 .prog{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#1d2bd8,#ff7a5c);z-index:9}
+.lang{flex:none;display:inline-flex;align-items:center;margin-left:8px;padding:3px;border:1px solid var(--line);border-radius:99px;font-size:13.5px;font-weight:600;letter-spacing:.04em}
+.lang b,.nav .lang a{display:grid;place-items:center;min-width:40px;min-height:32px;padding:0 10px;border-radius:99px}
+.lang b{background:#1d2bd8;color:#fff;font-weight:600}
+.nav .lang a{color:var(--soft);font-size:13.5px}
+.nav .lang a:hover{color:#1d2bd8;background:var(--tint)}
+.edu-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.edu-links a{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border:1px solid var(--line);border-radius:99px;font-size:14.5px;font-weight:600;color:var(--blue);text-decoration:none;transition:border-color .2s,background .2s}
+.edu-links a:hover{border-color:var(--blue);background:var(--tint)}
+@media(max-width:560px){.nav>a{display:none}.lang{margin-left:0}}

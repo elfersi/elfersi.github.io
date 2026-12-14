@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analyse du marché immobilier américain</title>
+<meta name="claude:search" content="Case study page from a data analytics portfolio. Visitors read a project fact sheet with context, role, methods, key result and limits, then the full case study with figures, tables and downloadable resources. Clean editorial layout with ultramarine accents, an illustrated header and a table of contents.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/project.css">
+<link rel="alternate" hreflang="en" href="../../projects/us-housing.html">
+</head>
+<body>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../fr/index.html">Aya <b>El Fersi</b></a>
+  <nav class="nav" aria-label="Sections"><a href="../../fr/index.html#skills">Compétences</a><a href="../../fr/index.html#projects">Projets</a><a href="../../fr/index.html#contact">Contact</a><span class="lang"><a href="../../projects/us-housing.html" hreflang="en" lang="en" aria-label="English version">EN</a><b aria-current="true">FR</b></span></nav>
+</div></header>
+
+<section class="band phead"><div class="wrap">
+  <a class="back" href="../../fr/index.html#projects">← Tous les projets</a>
+  <div class="hd"><div>
+    <div class="chips"><span class="chip">R</span><span class="chip">ggplot2</span><span class="chip">Régression</span></div>
+    <h1>Analyse du marché immobilier américain</h1>
+    
+  </div><div class="cover" id="cover" data-c="housing" aria-hidden="true"></div></div>
+  <dl class="sheet"><dt>Contexte :</dt><dd>Cours Data Analysis and Software, M1 BDEEM, décembre 2025 – janvier 2026 · <em>Projet académique</em></dd><dt>Question :</dt><dd>Les caractéristiques des logements et les attributs du quartier peuvent-ils expliquer la variation des prix immobiliers ?</dd><dt>Périmètre :</dt><dd>Jeu de données Kaggle USA Housing Dataset (ArnavGupta) : 300 observations, 9 variables explicatives, 1 variable cible (Price, en USD)</dd><dt>Mon rôle :</dt><dd>Projet individuel</dd><dt>Données et méthodes :</dt><dd>R (Tidyverse, ggplot2) : inspection des données, contrôle des valeurs manquantes, analyse exploratoire, visualisation, régression linéaire simple et multiple</dd><dt>Qualité des données :</dt><dd>Valeurs manquantes vérifiées pour les variables clés (voir le script R)</dd><dt>Livrables :</dt><dd>Rapport du projet (PDF), script R, dépôt GitHub (liens ci-dessous)</dd><dt>Résultat clé :</dt><dd class="hi">Aucune relation statistiquement significative (régression multiple : R² = 0,0043, p = 0,937)</dd><dt>Limites et enseignements :</dt><dd>Variables omises (revenu, accès au crédit immobilier, localisation précise), problèmes de mesure et multicolinéarité. Une analyse pertinente nécessite des données plus riches et des méthodes plus avancées.</dd></dl>
+</div></section>
+
+<section class="band body"><div class="wrap">
+  <nav class="toc" aria-label="Sur cette page"><a href="#presentation-du-projet">Présentation du projet</a><a href="#question-metier">Question métier</a><a href="#donnees">Données</a><a href="#methodologie">Méthodologie</a><a href="#resultats">Résultats</a><a href="#discussion-et-limites">Discussion et limites</a><a href="#conclusion">Conclusion</a><a href="#ressources">Ressources</a><a href="#competences-mobilisees"> Compétences mobilisées</a></nav>
+  <div class="main"><figure class="fig"><a href="../../assets/img/housing-0.png" class="zoom"><img src="../../assets/img/housing-0.png" alt="Figure du projet" loading="lazy"></a></figure><section class="sec" id="presentation-du-projet"><h2>Présentation du projet</h2><p>Ce projet analyse les prix immobiliers aux États-Unis à partir de données Kaggle. Il étudie l'effet des caractéristiques structurelles et des attributs du quartier sur la valeur des biens. L'analyse s'appuie sur des statistiques descriptives, des nuages de points et des modèles de régression linéaire pour faire ressortir les tendances du marché immobilier.</p>
+<p>Ce projet a été réalisé dans le cadre de mon Master, avec un accent sur l'analyse de données et l'économie appliquée.</p></section><section class="sec" id="question-metier"><h2>Question métier</h2><p>Les caractéristiques des logements et les attributs du quartier peuvent-ils expliquer la variation des prix immobiliers ?</p></section><section class="sec" id="donnees"><h2>Données</h2><p><strong>Source des données :</strong> Kaggle - USA Housing Dataset (ArnavGupta)</p>
+<p><strong>Lien :</strong> <a href="https://www.kaggle.com/datasets/arnavgupta1205/usa-housing-dataset">https://www.kaggle.com/datasets/arnavgupta1205/usa-housing-dataset</a></p>
+<p>Taille du jeu de données : 300 observations</p>
+<p>9 variables explicatives</p>
+<p>1 variable cible (Price)</p>
+<p><strong>Variables clés :</strong></p>
+<ul><li><strong>Price :</strong> prix du logement (variable dépendante)</li><li><strong>SquareFeet :</strong> surface du bien</li><li><strong>Bedrooms &amp; Bathrooms :</strong> nombre de pièces</li><li><strong>YearBuilt :</strong> année de construction</li><li><strong>GarageSpaces &amp; LotSize :</strong> caractéristiques structurelles</li><li><strong>CrimeRate :</strong> mesure de la sécurité du quartier</li><li><strong>SchoolRating :</strong> indicateur de qualité des écoles</li><li><strong>ZipCode :</strong> localisation géographique</li></ul></section><section class="sec" id="methodologie"><h2>Méthodologie</h2><p>Démarche</p>
+<ul class="steps"><li>Inspection des données</li><li>Nettoyage des données</li><li>Analyse exploratoire des données (EDA)</li><li>Visualisation des données</li><li>Régression linéaire simple</li><li>Régression linéaire multiple</li><li>Interprétation des résultats</li></ul></section><section class="sec" id="resultats"><h2>Résultats</h2><p>L'analyse met en évidence une forte hétérogénéité du marché immobilier et confirme qu'aucune variable ne peut à elle seule expliquer la variation des prix.</p>
+<p>Principales statistiques descriptives :</p>
+<ul><li>Les prix vont de 112 666 $ à 999 684 $ (médiane : 505 807 $ ; moyenne : 522 762 $)</li><li>La surface va de 840 à 4 997 pieds carrés (médiane : 3 127 pieds carrés)</li><li>Le taux de criminalité va de 0,19 à 99,71 ; la note des écoles va de 1 à 9 (médiane : 5)</li></ul>
+<p>Visualisations clés :</p>
+<ul><li>La figure 1 montre la relation entre le prix et la surface<figure class="fig"><a href="../../assets/img/housing-1.png" class="zoom"><img src="../../assets/img/housing-1.png" alt="La relation est positive en théorie, mais les données montrent une forte dispersion et aucune tendance linéaire nette." loading="lazy"></a><figcaption>La relation est positive en théorie, mais les données montrent une forte dispersion et aucune tendance linéaire nette.</figcaption></figure></li><li>La figure 2 montre la relation entre le prix et le taux de criminalité du quartier<figure class="fig"><a href="../../assets/img/housing-2.png" class="zoom"><img src="../../assets/img/housing-2.png" alt="Aucune relation négative nette n&#x27;apparaît dans l&#x27;échantillon." loading="lazy"></a><figcaption>Aucune relation négative nette n'apparaît dans l'échantillon.</figcaption></figure></li><li>La figure 3 montre la relation entre le prix et la note des écoles<figure class="fig"><a href="../../assets/img/housing-3.png" class="zoom"><img src="../../assets/img/housing-3.png" alt="Les prix restent très dispersés quelle que soit la note des écoles." loading="lazy"></a><figcaption>Les prix restent très dispersés quelle que soit la note des écoles.</figcaption></figure></li></ul>
+<p>Analyse de régression :</p>
+<ul><li>Les régressions simples ne montrent aucun effet statistiquement significatif de la surface, du taux de criminalité ou de la qualité des écoles sur le prix</li><li>La régression multiple (surface, chambres, salles de bain, taux de criminalité et note des écoles) confirme cette absence de significativité (R² = 0,0043, p = 0,937), même si les coefficients vont dans le sens attendu</li><li>Enseignement : les prix immobiliers dépendent de plusieurs facteurs qui interagissent ; de simples relations bivariées ne peuvent pas expliquer entièrement leur variation</li></ul></section><section class="sec" id="discussion-et-limites"><h2>Discussion et limites</h2><p>L'analyse n'a trouvé aucune relation statistiquement significative entre les prix et les variables retenues. Cela reflète les limites du jeu de données plutôt qu'une contradiction avec la théorie économique.</p>
+<p><strong>Principales limites :</strong></p>
+<ul><li><strong>Variables omises :</strong> le jeu de données exclut des facteurs importants comme le revenu des ménages, le taux d'emploi, l'accès au crédit immobilier, l'état du bien et la proximité des pôles économiques. Le revenu des ménages détermine directement le pouvoir d'achat et la disposition à payer, la localisation précise influence l'accès aux centres-villes et aux équipements, et l'accès au crédit façonne la demande via la capacité d'emprunt. Inclure ces variables permettrait de mieux expliquer la variation des prix au-delà des caractéristiques de base des biens</li><li><strong>Problèmes de mesure :</strong> SchoolRating et CrimeRate peuvent mal refléter la réalité. ZipCode est trop large pour capter les effets spatiaux.</li><li><strong>Multicolinéarité :</strong> SquareFeet, Bedrooms et Bathrooms se recoupent, ce qui réduit la précision des coefficients estimés.</li></ul>
+<p><strong>Pistes d'amélioration :</strong></p>
+<ul><li>Ajouter des variables plus riches : revenu, emploi, rénovations et coordonnées géographiques précises.</li><li>Appliquer des modèles d'économétrie spatiale ou du machine learning non linéaire pour capter les interactions complexes et les effets de localisation.</li></ul></section><section class="sec" id="conclusion"><h2>Conclusion</h2><p>Ce projet a étudié les facteurs qui déterminent les prix immobiliers aux États-Unis à l'aide de statistiques descriptives, de visualisations et de modèles de régression linéaire.</p>
+<p>Points clés à retenir :</p>
+<ul><li>La surface, le nombre de pièces, le taux de criminalité et la qualité des écoles n'expliquent pas à eux seuls la variation des prix dans ce jeu de données.</li><li>Les prix immobiliers dépendent de facteurs complexes et multidimensionnels qui interagissent d'une façon que des modèles simples ne peuvent pas capter.</li><li>Une analyse pertinente nécessite des données plus riches et des méthodes plus avancées.</li></ul>
+<p>Ce projet illustre une démarche complète d'analyse de données, de l'exploration à la modélisation statistique et à l'interprétation.</p></section><section class="sec" id="ressources"><h2>Ressources</h2><p>Jeu de données :</p>
+<p>Kaggle - USA Housing Dataset (ArnavGupta)</p>
+<p><a href="https://www.kaggle.com/datasets/arnavgupta1205/usa-housing-dataset">https://www.kaggle.com/datasets/arnavgupta1205/usa-housing-dataset</a></p>
+<p>Rapport du projet (PDF, en anglais) :</p>
+<a class="res" href="../../assets/files/housing/Report.pdf"><span class="ic">PDF</span><b>Report.pdf</b><span class="muted">491 KiB</span></a>
+<p>Script R</p>
+<a class="res" href="https://github.com/elfersi/us-housing-data-analysis/blob/main/housing_analysis.R"><span class="ic">Lien</span><b>https://github.com/elfersi/us-housing-data-analysis/blob/main/housing_analysis.R</b></a>
+<p>Dépôt GitHub</p>
+<a class="res" href="https://github.com/elfersi/us-housing-data-analysis"><span class="ic">Lien</span><b>https://github.com/elfersi/us-housing-data-analysis</b></a></section><section class="sec" id="competences-mobilisees"><h2><strong> Compétences mobilisées</strong></h2><div class="cards"><div class="card"><p><strong>Analyse de données</strong></p>
+<ul><li>Nettoyage des données</li><li>Analyse exploratoire des données</li><li>Interprétation statistique</li><li>Régression linéaire</li></ul></div><div class="card"><p><strong>Visualisation</strong></p>
+<ul><li>Visualisation des données</li><li>ggplot2</li></ul></div><div class="card"><p><strong>Technique</strong></p>
+<ul><li>R</li><li>Tidyverse</li></ul></div><div class="card"><p><strong>Analytique</strong></p>
+<ul><li>Esprit critique</li><li>Interprétation des résultats</li></ul></div></div></section></div>
+</div></section>
+
+<footer class="band pnext"><div class="wrap">
+  <a href="financial-network.html"><span>← Précédent</span>Enquête sur un réseau financier</a>
+  <a href="power-bi-supply-chain.html" class="r"><span>Suivant →</span>Power BI — Performance des ventes et de la supply chain d&#x27;un e-commerce</a>
+</div></footer>
+<footer class="band foot"><div class="wrap"><span>Portfolio Data Analytics | Aya El Fersi</span><a href="../../fr/index.html#contact">Contact</a></div></footer>
+<script src="../../assets/covers.js"></script>
+<script>{const c=document.getElementById('cover');if(c&&window.COVERS)c.innerHTML=window.COVERS[c.dataset.c];
+const pg=document.getElementById('prog');const f=()=>{const d=document.documentElement;pg.style.transform=`scaleX(${d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight)})`;};addEventListener('scroll',f,{passive:true});f();
+const links=[...document.querySelectorAll('.toc a')];const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1)));
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));}});},{rootMargin:'-30% 0px -60% 0px'});secs.forEach(s=>s&&io.observe(s));}</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</body>
+</html>

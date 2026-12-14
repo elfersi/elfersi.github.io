@@ -9,12 +9,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/project.css">
+<link rel="alternate" hreflang="fr" href="../fr/projects/us-housing.html">
 </head>
 <body>
 <div class="prog" id="prog" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
   <a class="brand" href="../index.html">Aya <b>El Fersi</b></a>
-  <nav class="nav" aria-label="Sections"><a href="../index.html#skills">Skills</a><a href="../index.html#projects">Projects</a><a href="../index.html#contact">Contact</a></nav>
+  <nav class="nav" aria-label="Sections"><a href="../index.html#skills">Skills</a><a href="../index.html#projects">Projects</a><a href="../index.html#contact">Contact</a><span class="lang"><b aria-current="true">EN</b><a href="../fr/projects/us-housing.html" hreflang="fr" lang="fr" aria-label="Version française">FR</a></span></nav>
 </div></header>
 
 <section class="band phead"><div class="wrap">
@@ -28,7 +29,7 @@
 </div></section>
 
 <section class="band body"><div class="wrap">
-  <nav class="toc" aria-label="On this page"><a href="#project-overview">Project Overview</a><a href="#business-question">Business Question</a><a href="#data">Data</a><a href="#methodology">Methodology</a><a href="#results">Results</a><a href="#discussion-amp-limitations">Discussion &amp; Limitations</a><a href="#conclusion">Conclusion</a><a href="#resources">Resources</a><a href="#skills-demonstrated"> Skills Demonstrated</a></nav>
+  <nav class="toc" aria-label="On this page"><a href="#project-overview">Project Overview</a><a href="#business-question">Business Question</a><a href="#data">Data</a><a href="#methodology">Methodology</a><a href="#results">Results</a><a href="#discussion-limitations">Discussion &amp; Limitations</a><a href="#conclusion">Conclusion</a><a href="#resources">Resources</a><a href="#skills-demonstrated"> Skills Demonstrated</a></nav>
   <div class="main"><figure class="fig"><a href="../assets/img/housing-0.png" class="zoom"><img src="../assets/img/housing-0.png" alt="Project figure" loading="lazy"></a></figure><section class="sec" id="project-overview"><h2>Project Overview</h2><p>This project analyzes US housing prices using Kaggle data. It examines how structural features and neighborhood attributes affect property values. The analysis uses descriptive statistics, scatterplots, and linear regression models to reveal patterns in the housing market.</p>
 <p>This project was conducted as part of my Master's degree, with a focus on data analysis and applied economics.</p></section><section class="sec" id="business-question"><h2>Business Question</h2><p>Can property characteristics and neighborhood attributes explain housing price variation?</p></section><section class="sec" id="data"><h2>Data</h2><p><strong>Dataset source:</strong> Kaggle - USA Housing Dataset (ArnavGupta)</p>
 <p><strong>Link:</strong> <a href="https://www.kaggle.com/datasets/arnavgupta1205/usa-housing-dataset">https://www.kaggle.com/datasets/arnavgupta1205/usa-housing-dataset</a></p>
@@ -43,7 +44,7 @@
 <p>Key Visualizations:</p>
 <ul><li>Figure 1 shows the relationship between housing prices and size<figure class="fig"><a href="../assets/img/housing-1.png" class="zoom"><img src="../assets/img/housing-1.png" alt="The relationship is positive in theory, but the data shows high dispersion and no clear linear pattern." loading="lazy"></a><figcaption>The relationship is positive in theory, but the data shows high dispersion and no clear linear pattern.</figcaption></figure></li><li>Figure 2 shows the relationship between housing prices and neighborhood crime rate<figure class="fig"><a href="../assets/img/housing-2.png" class="zoom"><img src="../assets/img/housing-2.png" alt="No clear negative relationship appears in the sample." loading="lazy"></a><figcaption>No clear negative relationship appears in the sample.</figcaption></figure></li><li>Figure 3 shows the relationship between housing prices and school rating<figure class="fig"><a href="../assets/img/housing-3.png" class="zoom"><img src="../assets/img/housing-3.png" alt="Housing prices remain highly dispersed across school ratings." loading="lazy"></a><figcaption>Housing prices remain highly dispersed across school ratings.</figcaption></figure></li></ul>
 <p>Regression analysis:</p>
-<ul><li>Simple regressions reveal no statistically significant effect of size, crime rate, or school quality on price</li><li>Multiple regression (including square footage, bedrooms, bathrooms, crime rate, and school rating) confirms this lack of significance (R² = 0.0043, p = 0.937), though coefficients align with expected patterns</li><li>Insight: Housing prices depend on multiple interacting factors, simple bivariate relationships cannot fully explain price variation</li></ul></section><section class="sec" id="discussion-amp-limitations"><h2>Discussion &amp; Limitations</h2><p>The analysis found no statistically significant relationships between housing prices and the selected variables. This reflects dataset limitations rather than contradictions with economic theory.</p>
+<ul><li>Simple regressions reveal no statistically significant effect of size, crime rate, or school quality on price</li><li>Multiple regression (including square footage, bedrooms, bathrooms, crime rate, and school rating) confirms this lack of significance (R² = 0.0043, p = 0.937), though coefficients align with expected patterns</li><li>Insight: Housing prices depend on multiple interacting factors, simple bivariate relationships cannot fully explain price variation</li></ul></section><section class="sec" id="discussion-limitations"><h2>Discussion &amp; Limitations</h2><p>The analysis found no statistically significant relationships between housing prices and the selected variables. This reflects dataset limitations rather than contradictions with economic theory.</p>
 <p><strong>Key limitations:</strong></p>
 <ul><li><strong>Omitted variables:</strong> The dataset excludes important factors like household income, employment rates, mortgage access, property condition, and proximity to economic centers. Household income directly determines purchasing power and willingness to pay, precise location influences access to city centers and amenities, and mortgage availability shapes demand through borrowing capacity. Including these variables would better explain housing price variation beyond basic property characteristics</li><li><strong>Measurement issues:</strong> SchoolRating and CrimeRate may not accurately reflect real conditions. ZipCode is too broad to capture spatial effects.</li><li><strong>Multicollinearity:</strong> SquareFeet, Bedrooms, and Bathrooms overlap, reducing the precision of coefficient estimates.</li></ul>
 <p><strong>Future improvements:</strong></p>
@@ -73,7 +74,7 @@
 <script src="../assets/covers.js"></script>
 <script>{const c=document.getElementById('cover');if(c&&window.COVERS)c.innerHTML=window.COVERS[c.dataset.c];
 const pg=document.getElementById('prog');const f=()=>{const d=document.documentElement;pg.style.transform=`scaleX(${d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight)})`;};addEventListener('scroll',f,{passive:true});f();
-const links=[...document.querySelectorAll('.toc a')];const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const links=[...document.querySelectorAll('.toc a')];const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1)));
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));}});},{rootMargin:'-30% 0px -60% 0px'});secs.forEach(s=>s&&io.observe(s));}</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </body>

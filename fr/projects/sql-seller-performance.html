@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analyse des ventes e-commerce et de la performance des vendeurs en SQL</title>
+<meta name="claude:search" content="Case study page from a data analytics portfolio. Visitors read a project fact sheet with context, role, methods, key result and limits, then the full case study with figures, tables and downloadable resources. Clean editorial layout with ultramarine accents, an illustrated header and a table of contents.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/project.css">
+<link rel="alternate" hreflang="en" href="../../projects/sql-seller-performance.html">
+</head>
+<body>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../fr/index.html">Aya <b>El Fersi</b></a>
+  <nav class="nav" aria-label="Sections"><a href="../../fr/index.html#skills">Compétences</a><a href="../../fr/index.html#projects">Projets</a><a href="../../fr/index.html#contact">Contact</a><span class="lang"><a href="../../projects/sql-seller-performance.html" hreflang="en" lang="en" aria-label="English version">EN</a><b aria-current="true">FR</b></span></nav>
+</div></header>
+
+<section class="band phead"><div class="wrap">
+  <a class="back" href="../../fr/index.html#projects">← Tous les projets</a>
+  <div class="hd"><div>
+    <div class="chips"><span class="chip">SQL</span><span class="chip">SQLite / DB Browser for SQLite</span><span class="chip">Business Analysis</span><span class="chip">Analyse de données</span></div>
+    <h1>Analyse des ventes e-commerce et de la performance des vendeurs en SQL</h1>
+    
+  </div><div class="cover" id="cover" data-c="sql" aria-hidden="true"></div></div>
+  <dl class="sheet"><dt>Contexte :</dt><dd>Projet personnel, août – septembre 2026 (après le M1 BDEEM) · <em>Projet à mon initiative</em></dd><dt>Question :</dt><dd>Quels vendeurs portent les ventes, et comment les ventes et la performance des vendeurs évoluent-elles dans le temps ?</dd><dt>Périmètre :</dt><dd>Brazilian E-Commerce Public Dataset by Olist (Kaggle) : base de données relationnelle avec commandes, clients, vendeurs, produits, paiements et avis. Montants en réais brésiliens (BRL) ; ventes = somme des prix des produits, hors frais de livraison.</dd><dt>Mon rôle :</dt><dd>Projet individuel</dd><dt>Données et méthodes :</dt><dd>SQLite / DB Browser for SQLite : JOIN, agrégations (GROUP BY, HAVING), CTE, fonctions de fenêtrage (RANK), séries temporelles mensuelles</dd><dt>Livrables :</dt><dd>Fichier de requêtes SQL sur GitHub (bouton ci-dessous)</dd><dt>Résultat clé :</dt><dd class="hi">13,59 M BRL de ventes réparties sur 3 095 vendeurs ; panier moyen de 137,75 BRL ; 2 997 clients avec 2 commandes ou plus</dd><dt>Limites et enseignements :</dt><dd>Analyse descriptive sur données publiques. Les frais de livraison, les coûts et les marges ne sont pas inclus, et les recommandations n'ont pas été testées. J'ai appris à traduire des questions métier en requêtes SQL sur plusieurs tables liées.</dd></dl>
+</div></section>
+
+<section class="band body"><div class="wrap">
+  <nav class="toc" aria-label="Sur cette page"><a href="#objectif-du-projet">Objectif du projet</a><a href="#methodologie">Méthodologie</a><a href="#principaux-resultats">Principaux résultats</a><a href="#indicateurs-cles"> Indicateurs clés</a><a href="#recommandations-metier-a-partir-de-donne">Recommandations métier (à partir de données publiques, non mises en œuvre)</a><a href="#analyse-sql">Analyse SQL</a></nav>
+  <div class="main"><section class="sec" id="objectif-du-projet"><h2>Objectif du projet</h2><p>Analyser les ventes e-commerce et la performance des vendeurs en SQL pour identifier les meilleurs vendeurs, suivre l'évolution des ventes et en tirer des enseignements métier concrets pour appuyer les décisions commerciales.</p>
+<p><strong>Jeu de données :</strong> Brazilian E-Commerce Public Dataset by Olist</p>
+<p><strong>Base de données :</strong> base e-commerce relationnelle avec commandes, clients, vendeurs, produits, paiements et avis.</p>
+<p><strong>Source : </strong><a href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Kaggle</a></p></section><section class="sec" id="methodologie"><h2>Méthodologie</h2><ul><li>Exploration d'une base de données e-commerce relationnelle en SQL.</li><li>Utilisation de <strong>JOIN</strong> pour combiner les données de commandes, de vendeurs, de produits et de clients.</li><li>Application d'<strong>agrégations </strong>et de<strong> GROUP BY</strong> pour calculer les KPI de ventes et de performance des vendeurs.</li><li>Utilisation de CTE et d'une fonction de fenêtrage (RANK) pour identifier le meilleur vendeur de chaque catégorie de produits.</li><li>Analyse de l'évolution des ventes à partir de données mensuelles.</li></ul></section><section class="sec" id="principaux-resultats"><h2>Principaux résultats</h2><ul><li><strong>Concentration des ventes :</strong> un nombre limité de vendeurs génère une part importante des ventes totales.</li><li><strong>Performance des vendeurs :</strong> certains vendeurs à fort volume ont un panier moyen inférieur à la moyenne globale, ce qui révèle des opportunités d'augmenter la valeur des commandes.</li><li><strong>Leadership par catégorie :</strong> la performance des vendeurs varie selon les catégories de produits, certains vendeurs dominant des catégories précises.</li><li><strong>Fidélisation des clients :</strong> il existe des clients récurrents, mais la plupart des clients ayant passé plusieurs commandes n'en ont passé que deux.</li><li><strong>Évolution des ventes :</strong> les ventes ont fortement augmenté à partir de 2017, avec plusieurs mois très performants en 2018.</li><li><strong>Dynamique des vendeurs :</strong> l'analyse mensuelle révèle de fortes variations de la performance des vendeurs dans le temps.</li></ul></section><section class="sec" id="indicateurs-cles"><h2><strong> Indicateurs clés</strong></h2><ul><li><strong>13,59 M BRL</strong> — Montant total des ventes analysées</li><li><strong>3 095</strong> — Vendeurs analysés</li><li><strong>4 391 BRL</strong> — Ventes moyennes par vendeur</li><li><strong>137,75 BRL</strong> — Panier moyen global</li><li><strong>2 997</strong> — Clients avec 2 commandes ou plus</li></ul></section><section class="sec" id="recommandations-metier-a-partir-de-donne"><h2>Recommandations métier (à partir de données publiques, non mises en œuvre)</h2><ul><li><strong>Suivre les vendeurs stratégiques :</strong> suivre la performance des meilleurs vendeurs et repérer les changements importants de leur activité.</li><li><strong>Accompagner les vendeurs en croissance :</strong> identifier les vendeurs dont les ventes progressent et leur apporter un soutien commercial ciblé.</li><li><strong>Développer les vendeurs peu performants :</strong> utiliser les KPI de performance pour repérer des leviers d'amélioration de l'activité et du panier moyen.</li><li><strong>Anticiper les périodes de forte demande :</strong> utiliser l'évolution mensuelle des ventes pour anticiper les pics d'activité et appuyer la planification commerciale et opérationnelle.</li></ul></section><section class="sec" id="analyse-sql"><h2>Analyse SQL</h2><p>L'analyse a couvert :</p>
+<ul><li>La performance commerciale des vendeurs</li><li>Les KPI de performance des vendeurs</li><li>Les meilleurs vendeurs</li><li>Le meilleur vendeur par catégorie de produits</li><li>Le comportement de réachat des clients</li><li>L'évolution mensuelle des ventes</li><li>La performance mensuelle des vendeurs</li></ul>
+<a class="btn" href="https://github.com/elfersi/E-commerce-Seller-Performance-Analytics-with-SQL/blob/main/queries_finales.sql">Voir les requêtes SQL →</a></section></div>
+</div></section>
+
+<footer class="band pnext"><div class="wrap">
+  <a href="market-basket.html"><span>← Précédent</span>Analyse du panier d&#x27;achat (Market Basket Analysis)</a>
+  <a href="hostease.html" class="r"><span>Suivant →</span>Stratégie de tarification dynamique pilotée par l&#x27;IA — HostEase</a>
+</div></footer>
+<footer class="band foot"><div class="wrap"><span>Portfolio Data Analytics | Aya El Fersi</span><a href="../../fr/index.html#contact">Contact</a></div></footer>
+<script src="../../assets/covers.js"></script>
+<script>{const c=document.getElementById('cover');if(c&&window.COVERS)c.innerHTML=window.COVERS[c.dataset.c];
+const pg=document.getElementById('prog');const f=()=>{const d=document.documentElement;pg.style.transform=`scaleX(${d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight)})`;};addEventListener('scroll',f,{passive:true});f();
+const links=[...document.querySelectorAll('.toc a')];const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1)));
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));}});},{rootMargin:'-30% 0px -60% 0px'});secs.forEach(s=>s&&io.observe(s));}</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</body>
+</html>

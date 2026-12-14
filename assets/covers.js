@@ -13,3 +13,9 @@ return {
  osint:`<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice"><rect width="400" height="200" fill="#eaf2f8"/><g stroke="${I}" stroke-width="2"><line x1="90" y1="100" x2="200" y2="60"/><line x1="200" y1="60" x2="310" y2="110"/><line x1="90" y1="100" x2="200" y2="150"/></g>${[[90,100,B],[200,60,I],[310,110,O],[200,150,B]].map(([x,y,c])=>`<circle cx="${x}" cy="${y}" r="18" fill="${c}"/>`).join('')}<circle cx="320" cy="60" r="30" fill="none" stroke="${I}" stroke-width="6"/><line x1="342" y1="82" x2="372" y2="112" stroke="${I}" stroke-width="8" stroke-linecap="round"/></svg>`
 };
 })();
+
+/* French labels for the cover illustrations (used on the /fr/ pages) */
+if (document.documentElement.lang === 'fr' && window.COVERS) {
+  const FR = [['On-time deliveries', 'Livraisons à temps'], ['vs 55% late', 'vs 55 % en retard'], ['>45%<', '>45 %<'], ['€ dynamic price', '€ prix dynamique'], ['R² = 0.0043', 'R² = 0,0043'], ['lift 2.18', 'lift 2,18'], ['>Submission<', '>Dépôt<'], ['>Verification<', '>Vérification<'], ['>Scoring<', '>Score<'], ['>Vickrey auction<', '>Enchère de Vickrey<'], ['>Escrow<', '>Séquestre<'], ['>Monitoring<', '>Suivi<']];
+  for (const k in window.COVERS) { let s = window.COVERS[k]; for (const [a, b] of FR) s = s.split(a).join(b); window.COVERS[k] = s; }
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analyse du panier d&#x27;achat (Market Basket Analysis)</title>
+<meta name="claude:search" content="Case study page from a data analytics portfolio. Visitors read a project fact sheet with context, role, methods, key result and limits, then the full case study with figures, tables and downloadable resources. Clean editorial layout with ultramarine accents, an illustrated header and a table of contents.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/project.css">
+<link rel="alternate" hreflang="en" href="../../projects/market-basket.html">
+</head>
+<body>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../fr/index.html">Aya <b>El Fersi</b></a>
+  <nav class="nav" aria-label="Sections"><a href="../../fr/index.html#skills">Compétences</a><a href="../../fr/index.html#projects">Projets</a><a href="../../fr/index.html#contact">Contact</a><span class="lang"><a href="../../projects/market-basket.html" hreflang="en" lang="en" aria-label="English version">EN</a><b aria-current="true">FR</b></span></nav>
+</div></header>
+
+<section class="band phead"><div class="wrap">
+  <a class="back" href="../../fr/index.html#projects">← Tous les projets</a>
+  <div class="hd"><div>
+    <div class="chips"><span class="chip">Python</span><span class="chip">Règles d&#x27;association</span><span class="chip">Apriori</span><span class="chip">Data Analytics</span><span class="chip">Orange Data Mining</span></div>
+    <h1>Analyse du panier d'achat (Market Basket Analysis)</h1>
+    
+  </div><div class="cover" id="cover" data-c="basket" aria-hidden="true"></div></div>
+  <dl class="sheet"><dt>Contexte :</dt><dd>Mémoire de Master 1 (M1 BDEEM), mai – juillet 2026 · <em>Projet de recherche individuel</em></dd><dt>Question :</dt><dd>Quels produits sont achetés ensemble, et ces associations restent-elles stables dans le temps ?</dd><dt>Périmètre :</dt><dd>Jeu de données Kaggle de transactions alimentaires : 38 765 lignes d'achat regroupées en 14 963 paniers (un panier = un client à une date)</dd><dt>Mon rôle :</dt><dd>Projet individuel</dd><dt>Données et méthodes :</dt><dd>Orange Data Mining (exploration, itemsets fréquents) et Python (pandas, mlxtend) : algorithme Apriori, support / confiance / lift, analyse mensuelle. Seuils : support min. 0,001, confiance min. 0,001</dd><dt>Livrables :</dt><dd>Rapport de recherche final (PDF), notebook Python, présentation, dépôt GitHub (liens ci-dessous)</dd><dt>Résultat clé :</dt><dd class="hi">L'une des règles les plus fortes, {whole milk, yogurt} → {sausage} : support 0,147 %, confiance 13,17 %, lift 2,18. Elle n'apparaît que 5 mois sur 12 : l'association n'est donc pas stable dans le temps.</dd><dt>Limites et enseignements :</dt><dd>Le distributeur et le contexte des données ne sont pas documentés ; pas de prix, de promotions ni de données clients ; support faible pour les règles les plus fortes ; l'analyse mensuelle porte sur une seule règle. J'ai appris qu'un jeu de données clairsemé peut bloquer un outil (Orange n'a généré aucune règle) et que le choix des seuils est décisif.</dd></dl>
+</div></section>
+
+<section class="band body"><div class="wrap">
+  <nav class="toc" aria-label="Sur cette page"><a href="#objectif">Objectif</a><a href="#methodologie">Méthodologie</a><a href="#preparation-des-donnees"># Préparation des données</a><a href="#outils-et-analyse"># Outils et analyse</a><a href="#extraction-des-regles-d-association"># Extraction des règles d&#x27;association</a><a href="#principaux-resultats">Principaux résultats</a><a href="#associations-de-produits"># Associations de produits</a><a href="#analyse-temporelle"># Analyse temporelle</a><a href="#applications-metier"># Applications métier</a><a href="#competences-developpees">Compétences développées</a><a href="#fichiers-du-projet">Fichiers du projet</a><a href="#liens">Liens</a></nav>
+  <div class="main"><section class="sec intro"><p>Analyse du comportement d'achat des consommateurs à partir de données transactionnelles de la grande distribution et de l'extraction de règles d'association. Le projet combine Orange Data Mining pour l'analyse exploratoire et Python pour une extraction plus poussée des règles d'association avec l'algorithme Apriori. Une analyse temporelle a aussi été menée pour étudier l'évolution des associations de produits selon les mois.</p></section><section class="sec" id="objectif"><h2>Objectif</h2><p>Identifier les associations de produits dans des transactions de la distribution et vérifier si elles restent stables dans le temps, tout en comparant les capacités d'analyse d'Orange Data Mining et de Python.</p></section><section class="sec" id="methodologie"><h2>Méthodologie</h2></section><section class="sec" id="preparation-des-donnees"><h2># Préparation des données</h2><p>Le jeu de données transactionnel a été nettoyé et transformé au format panier, chaque transaction représentant un ensemble de produits achetés. La présence des produits a été codée en binaire pour préparer les données à l'extraction d'itemsets fréquents et de règles d'association.</p></section><section class="sec" id="outils-et-analyse"><h2># Outils et analyse</h2><p>Orange Data Mining a servi à l'analyse exploratoire et à la découverte d'itemsets fréquents. Python, avec pandas et mlxtend, a ensuite servi à une extraction plus avancée des règles d'association avec l'algorithme Apriori, à partir du support, de la confiance et du lift.</p></section><section class="sec" id="extraction-des-regles-d-association"><h2># Extraction des règles d'association</h2><p>Les règles d'association ont été évaluées selon le support, la confiance et le lift pour identifier des relations pertinentes entre produits. L'algorithme Apriori a été choisi pour sa transparence et son interprétabilité, et une analyse mensuelle a été menée pour étudier l'évolution de certaines associations dans le temps.</p></section><section class="sec" id="principaux-resultats"><h2>Principaux résultats</h2></section><section class="sec" id="associations-de-produits"><h2># Associations de produits</h2><p>Les produits les plus achetés étaient le lait entier (whole milk, dans 15,79 % des paniers), les autres légumes (12,21 %), les petits pains (11,00 %), les sodas (9,71 %) et les yaourts (8,59 %).</p>
+<p>Plusieurs des associations les plus fortes concernaient le lait entier, le yaourt et la saucisse : {whole milk, yogurt} → {sausage} (lift 2,18), {sausage, whole milk} → {yogurt} (lift 1,91) et {sausage, yogurt} → {whole milk} (lift 1,62). Une autre règle notable était {specialty chocolate} → {citrus fruit} (lift 1,65).</p>
+<p>Ces règles ont un support faible (par ex. 0,147 % des paniers pour {whole milk, yogurt} → {sausage}) : elles concernent un nombre limité de transactions et doivent être interprétées avec prudence.</p></section><section class="sec" id="analyse-temporelle"><h2># Analyse temporelle</h2><p>La règle {whole milk, yogurt} → {sausage} a été analysée mois par mois. Elle n'apparaît que sur 5 mois (janvier, mars, avril, septembre et novembre), avec le support le plus élevé en janvier (0,465 %) et en novembre (0,393 %), et des valeurs bien plus faibles en mars, avril et septembre. L'association n'est donc pas stable sur l'année.</p></section><section class="sec" id="applications-metier"><h2># Applications métier</h2><p>Ces résultats peuvent appuyer le placement des produits, la vente croisée, les offres groupées, les promotions ciblées, la planification des stocks et les stratégies de recommandation. L'analyse temporelle peut aussi aider les entreprises à adapter leurs stratégies marketing et produit à l'évolution des habitudes d'achat.</p></section><section class="sec" id="competences-developpees"><h2>Compétences développées</h2><ul><li>Python et pandas</li><li>Extraction de règles d'association</li><li>Algorithme Apriori</li><li>Nettoyage et transformation des données</li><li>Analyse exploratoire des données</li><li>Interprétation statistique</li><li>Enseignements métier et consommateurs</li></ul></section><section class="sec" id="fichiers-du-projet"><h2>Fichiers du projet</h2><p><strong>Rapport final (en anglais)</strong></p>
+<p>Market Basket Analysis — Rapport de recherche final</p>
+<a class="res" href="../../assets/files/basket/Market_Basket_Analysis-Final_Research_Report.pdf"><span class="ic">PDF</span><b>Market Basket Analysis — Final Research Report.pdf</b><span class="muted">1.3 MiB</span></a>
+<p><strong>Analyse Python</strong></p>
+<p>Préparation des données, algorithme Apriori, règles d'association et analyse temporelle</p>
+<a class="res" href="../../assets/files/basket/Market_Basket_Analysis.ipynb"><span class="ic">Notebook</span><b>Market_Basket_Analysis.ipynb</b><span class="muted">120.2 KiB</span></a>
+<p><strong>Présentation du projet (en anglais)</strong></p>
+<p>Présentation de la méthodologie, des résultats et des implications managériales</p>
+<a class="res" href="../../assets/files/basket/Market_Basket_Analysis_Presentation.pdf"><span class="ic">PDF</span><b>Market_Basket_Analysis_Presentation.pdf</b><span class="muted">697.1 KiB</span></a></section><section class="sec" id="liens"><h2>Liens</h2><p><a href="https://github.com/elfersi/market-basket-analysis"><strong> Dépôt GitHub</strong></a></p></section></div>
+</div></section>
+
+<footer class="band pnext"><div class="wrap">
+  <a href="power-bi-supply-chain.html"><span>← Précédent</span>Power BI — Performance des ventes et de la supply chain d&#x27;un e-commerce</a>
+  <a href="sql-seller-performance.html" class="r"><span>Suivant →</span>Analyse des ventes e-commerce et de la performance des vendeurs en SQL</a>
+</div></footer>
+<footer class="band foot"><div class="wrap"><span>Portfolio Data Analytics | Aya El Fersi</span><a href="../../fr/index.html#contact">Contact</a></div></footer>
+<script src="../../assets/covers.js"></script>
+<script>{const c=document.getElementById('cover');if(c&&window.COVERS)c.innerHTML=window.COVERS[c.dataset.c];
+const pg=document.getElementById('prog');const f=()=>{const d=document.documentElement;pg.style.transform=`scaleX(${d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight)})`;};addEventListener('scroll',f,{passive:true});f();
+const links=[...document.querySelectorAll('.toc a')];const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1)));
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));}});},{rootMargin:'-30% 0px -60% 0px'});secs.forEach(s=>s&&io.observe(s));}</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</body>
+</html>

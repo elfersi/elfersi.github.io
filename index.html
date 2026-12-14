@@ -9,13 +9,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="alternate" hreflang="fr" href="fr/index.html">
 </head>
 <body>
 
 <header class="top"><div class="wrap">
   <a class="brand" href="index.html">Aya <b>El Fersi</b></a>
   <nav class="nav" aria-label="Sections">
-    <a href="#about" class="opt">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education" class="opt">Education</a><a href="#contact">Contact</a>
+    <a href="#about" class="opt">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education" class="opt">Education</a><a href="#contact">Contact</a><span class="lang"><b aria-current="true">EN</b><a href="fr/index.html" hreflang="fr" lang="fr" aria-label="Version française">FR</a></span>
   </nav>
 </div></header>
 
@@ -109,12 +110,15 @@
 <style>
 .about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,80px);align-items:start}
 .about h2{font-size:clamp(34px,4.6vw,54px)}
+.who{display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.portrait{width:clamp(150px,18vw,230px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 6px var(--bg),0 0 0 8px #1d2bd8,0 24px 50px rgba(29,43,216,.25)}
+@media(max-width:760px){.who{flex-direction:row;align-items:center}.portrait{width:110px}}
 .about p{font-size:18px;max-width:66ch}
 .about p:first-child{font-family:Spectral,Georgia,serif;font-size:clamp(22px,2.4vw,27px);line-height:1.35}
 @media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band about" id="about"><div class="wrap">
-  <h2>About Me</h2>
+  <div><div class="who"><img class="portrait" src="assets/img/aya.jpg" alt="Photo of Aya El Fersi" width="320" height="320"><h2>About Me</h2></div></div>
   <div>
     <p>M2 student in <strong>Behavioral and Digital Economics for Effective Management (BDEEM)</strong> — Master's in Economic Intelligence, <strong>Université Marie et Louis Pasteur</strong> (formerly University of Franche-Comté), 2025–2027.</p>
     <p><strong>Professional goal:</strong> become a <strong>Business Analyst focused on performance and data</strong>. From January 2027, I will join <strong>Lesieur</strong> as Store Performance &amp; Activation Assistant (end-of-studies internship), a role with business analysis missions focused on store performance and data.</p>
@@ -230,6 +234,7 @@
       <span class="when">2025 — 2027 (expected) · currently in M2</span>
       <h3>Master's Degree in Economic Intelligence — Behavioral and Digital Economics for Effective Management (BDEEM)</h3>
       <p class="muted">Université Marie et Louis Pasteur (formerly University of Franche-Comté)</p>
+      <p class="edu-links"><a href="https://intelligence-economique-bdeem.ubfc.fr/m1/">M1 BDEEM program ↗</a><a href="https://intelligence-economique-bdeem.ubfc.fr/programs-courses/m2/">M2 BDEEM program ↗</a></p>
       <div class="cw"><p><strong>Relevant Coursework</strong></p>
       <div class="chips"><span class="chip">Data Analysis and Software</span><span class="chip">Visualization and Reporting Data Tools</span><span class="chip">Big Data and Business Intelligence</span><span class="chip">Supervised Project in AI</span><span class="chip">Digital Platforms, Artificial Intelligence and Economics</span><span class="chip">Behavioral Tools and Nudges in Action</span><span class="chip">Competition Policy</span><span class="chip">Business Game</span><span class="chip">Econometrics</span></div></div>
     </div>

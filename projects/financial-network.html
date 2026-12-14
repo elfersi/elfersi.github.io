@@ -9,12 +9,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/project.css">
+<link rel="alternate" hreflang="fr" href="../fr/projects/financial-network.html">
 </head>
 <body>
 <div class="prog" id="prog" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
   <a class="brand" href="../index.html">Aya <b>El Fersi</b></a>
-  <nav class="nav" aria-label="Sections"><a href="../index.html#skills">Skills</a><a href="../index.html#projects">Projects</a><a href="../index.html#contact">Contact</a></nav>
+  <nav class="nav" aria-label="Sections"><a href="../index.html#skills">Skills</a><a href="../index.html#projects">Projects</a><a href="../index.html#contact">Contact</a><span class="lang"><b aria-current="true">EN</b><a href="../fr/projects/financial-network.html" hreflang="fr" lang="fr" aria-label="Version française">FR</a></span></nav>
 </div></header>
 
 <section class="band phead"><div class="wrap">
@@ -28,7 +29,7 @@
 </div></section>
 
 <section class="band body"><div class="wrap">
-  <nav class="toc" aria-label="On this page"><a href="#project-overview">Project Overview</a><a href="#methodology">Methodology</a><a href="#companies-investigated">Companies Investigated</a><a href="#key-findings">Key Findings</a><a href="#my-contribution">My Contribution</a><a href="#research-limitations">Research Limitations</a><a href="#tools-amp-sources">Tools &amp; Sources</a><a href="#skills-developed">Skills Developed</a><a href="#deliverables">Deliverables</a></nav>
+  <nav class="toc" aria-label="On this page"><a href="#project-overview">Project Overview</a><a href="#methodology">Methodology</a><a href="#companies-investigated">Companies Investigated</a><a href="#key-findings">Key Findings</a><a href="#my-contribution">My Contribution</a><a href="#research-limitations">Research Limitations</a><a href="#tools-sources">Tools &amp; Sources</a><a href="#skills-developed">Skills Developed</a><a href="#deliverables">Deliverables</a></nav>
   <div class="main"><section class="sec" id="project-overview"><h2>Project Overview</h2><p>This university project, conducted as part of the Big Data and Business Intelligence course, focused on the reconstruction of part of Jeffrey Epstein’s financial network.</p>
 <p>Our team investigated three companies across different jurisdictions, Environmental Solutions Worldwide, Inc. (Canada), Poplar Inc. (U.S. Virgin Islands), and La Hougue Financial Management Services Ltd (Jersey), to identify potential financial, ownership or structural connections.</p>
 <p>The investigation combined corporate registries, SEC filings, court documents and open-source databases to reconstruct ownership structures, identify key actors and cross-check information across multiple sources.</p><div class="callout"><p><strong>Project Goal</strong></p>
@@ -50,7 +51,7 @@
 <p><strong>Corporate research</strong></p>
 <p><strong>SEC &amp; registry analysis</strong></p>
 <p><strong>Cross-source verification</strong></p><div class="callout"><p><strong>Main Insight</strong></p>
-<p>Financial investigation requires more than finding names in databases. Reliable conclusions depend on reconstructing ownership, distinguishing between similar entities and verifying connections across multiple independent sources.</p></div></section><section class="sec" id="research-limitations"><h2>Research Limitations</h2><p>The investigation was conducted within a limited academic timeframe and relied primarily on publicly available information. Some ownership relationships could not be fully reconstructed due to limited data availability and jurisdictional differences.</p></section><section class="sec" id="tools-amp-sources"><h2>Tools &amp; Sources</h2><p><strong>Corporate Registries</strong></p>
+<p>Financial investigation requires more than finding names in databases. Reliable conclusions depend on reconstructing ownership, distinguishing between similar entities and verifying connections across multiple independent sources.</p></div></section><section class="sec" id="research-limitations"><h2>Research Limitations</h2><p>The investigation was conducted within a limited academic timeframe and relied primarily on publicly available information. Some ownership relationships could not be fully reconstructed due to limited data availability and jurisdictional differences.</p></section><section class="sec" id="tools-sources"><h2>Tools &amp; Sources</h2><p><strong>Corporate Registries</strong></p>
 <p><code>SEC EDGAR</code> • <code>Ontario Business Registry</code> • <code>OpenCorporates</code> • <code>JFSC</code></p>
 <p><strong> Investigation Sources</strong></p>
 <p><code>Court Records</code> • <code>FOIA Documents</code> • <code>ICIJ Offshore Leaks</code></p>
@@ -75,7 +76,7 @@
 <script src="../assets/covers.js"></script>
 <script>{const c=document.getElementById('cover');if(c&&window.COVERS)c.innerHTML=window.COVERS[c.dataset.c];
 const pg=document.getElementById('prog');const f=()=>{const d=document.documentElement;pg.style.transform=`scaleX(${d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight)})`;};addEventListener('scroll',f,{passive:true});f();
-const links=[...document.querySelectorAll('.toc a')];const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const links=[...document.querySelectorAll('.toc a')];const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1)));
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));}});},{rootMargin:'-30% 0px -60% 0px'});secs.forEach(s=>s&&io.observe(s));}</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </body>
